@@ -26,6 +26,8 @@ This repo includes a minimal PHP login lab to test the script against:
 ├── dashboard.php   # protected page shown after a successful login
 ├── logout.php      # destroys the session and returns to login.php
 └── README.md
+
+
 login.php — displays the login form and handles the POST request. On a correct username/password, it starts a PHP session and redirects (302) to dashboard.php. On failure, it reloads the form with an error message.
 dashboard.php — a protected page, only reachable with a valid session. Displays "Welcome, <username>!" and a confirmation that authentication succeeded.
 logout.php — destroys the current PHP session and redirects back to login.php.
