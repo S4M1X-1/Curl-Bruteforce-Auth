@@ -2,6 +2,7 @@
 
 # ==========================================================
 # PROJECT : Bash Web Security Lab
+# Author: S4m1X
 # VERSION : 1.2.0
 # DESCRIPTION: HTTP POST login brute-force tester with cURL
 # ==========================================================
