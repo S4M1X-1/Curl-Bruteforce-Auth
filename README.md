@@ -22,9 +22,13 @@ This repo includes a minimal PHP login lab to test the script against:
 
 `
 ├── bruteforce.sh
+
 ├── login.php       # login form + authentication check
+
 ├── dashboard.php   # protected page shown after a successful login
+
 ├── logout.php      # destroys the session and returns to login.php
+
 └── README.md
 `
 
