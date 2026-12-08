@@ -132,13 +132,13 @@ Only run this test against your own local application or an environment for whic
 The script accepts three arguments:
 
 ```bash
-./login_test.sh <[URL]> <username> <list_passwords.txt>
+bash bruteforce.sh <[URL]> <username> <list_passwords.txt>
 ```
 
 Example for the local PHP lab:
 
 ```bash
-./login_test.sh http://127.0.0.1:8000/login.php admin wordlist.txt
+bash bruteforce.sh http://127.0.0.1:8000/login.php admin wordlist.txt
 ```
 
 ### Script Parameters
